@@ -34,3 +34,7 @@ Sem atribuicao obrigatoria. Uso comercial, modificacao e redistribuicao permitid
 - Simplificacao meshoptimizer so de indices quando passa de 8k tris. Texturas WebP de no maximo 1024 px. Compressao EXT_meshopt_compression com quantizacao.
 
 Ficha gerada automaticamente em 2026-11-26 por `makehuman/scripts/gerar_licencas_roupas.py`.
+
+## Modificação (dezembro/2026)
+
+- Peito sem relevo anatômico (`scripts/makehuman/busto.py`): o bico copiado do corpo foi removido (calota lisa ajustada em volta) e o tecido atravessa o vão entre os seios e a dobra de baixo; conferido por `testes/avatares/nunca_sem_roupa.cjs` (curvatura/relevo perto do mamilo).

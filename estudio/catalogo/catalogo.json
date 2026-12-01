@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "observacao": "PROTÓTIPO — catálogo de demonstração com dados fictícios. Peças sem arquivo3d usam geometria provisória gerada em código.",
+ "observacao": "Catálogo do Estúdio 3D (dados fictícios de demonstração). Corpo, cabelos e roupas: assets MakeHuman CC0. Tênis: modelos finais gerados em código (famílias genéricas, sem marcas). Peças em código ainda não finalizadas aparecem como provisórias (PROTÓTIPO).",
  "cabelos": [
   {
    "id": "careca",
@@ -167,9 +167,12 @@
     "autor": "MakeHuman / MPFB",
     "url_origem": "https://static.makehumancommunity.org/",
     "atribuicao": null,
-    "uso_comercial": true
+    "uso_comercial": true,
+    "ficha": "./licencas/makehuman-cabelo_short02_masculino.md"
    },
-   "categoria": "cabelo"
+   "categoria": "cabelo",
+   "desenho": "classico",
+   "sobChapeu": "mh-bem-curto"
   },
   {
    "id": "mh-bem-curto",
@@ -187,9 +190,11 @@
     "autor": "MakeHuman / MPFB",
     "url_origem": "https://static.makehumancommunity.org/",
     "atribuicao": null,
-    "uso_comercial": true
+    "uso_comercial": true,
+    "ficha": "./licencas/makehuman-cabelo_short04_masculino.md"
    },
-   "categoria": "cabelo"
+   "categoria": "cabelo",
+   "desenho": "raspado"
   },
   {
    "id": "mh-chanel",
@@ -207,9 +212,12 @@
     "autor": "MakeHuman / MPFB",
     "url_origem": "https://static.makehumancommunity.org/",
     "atribuicao": null,
-    "uso_comercial": true
+    "uso_comercial": true,
+    "ficha": "./licencas/makehuman-cabelo_bob02_masculino.md"
    },
-   "categoria": "cabelo"
+   "categoria": "cabelo",
+   "desenho": "chanel",
+   "longo": true
   },
   {
    "id": "mh-longo",
@@ -227,9 +235,12 @@
     "autor": "MakeHuman / MPFB",
     "url_origem": "https://static.makehumancommunity.org/",
     "atribuicao": null,
-    "uso_comercial": true
+    "uso_comercial": true,
+    "ficha": "./licencas/makehuman-cabelo_long01_masculino.md"
    },
-   "categoria": "cabelo"
+   "categoria": "cabelo",
+   "desenho": "longo",
+   "longo": true
   },
   {
    "id": "mh-rabo",
@@ -247,9 +258,12 @@
     "autor": "MakeHuman / MPFB",
     "url_origem": "https://static.makehumancommunity.org/",
     "atribuicao": null,
-    "uso_comercial": true
+    "uso_comercial": true,
+    "ficha": "./licencas/makehuman-cabelo_ponytail01_masculino.md"
    },
-   "categoria": "cabelo"
+   "categoria": "cabelo",
+   "desenho": "rabo",
+   "longo": true
   },
   {
    "id": "mh-black-power",
@@ -267,9 +281,272 @@
     "autor": "MakeHuman / MPFB",
     "url_origem": "https://static.makehumancommunity.org/",
     "atribuicao": null,
-    "uso_comercial": true
+    "uso_comercial": true,
+    "ficha": "./licencas/makehuman-cabelo_afro01_masculino.md"
    },
-   "categoria": "cabelo"
+   "categoria": "cabelo",
+   "desenho": "blackpower",
+   "sobChapeu": "mh-bem-curto",
+   "volumoso": true
+  },
+  {
+   "id": "mh-classico",
+   "nome": "Clássico",
+   "arquivo3d": "./modelos/corpo/makehuman/cabelo_short01_{sexo}.glb",
+   "status": "publicado",
+   "desenho": "classico",
+   "licenca": {
+    "tipo": "CC0-1.0",
+    "autor": "MakeHuman Community (makehuman_system_assets, hair/short01)",
+    "url_origem": "https://files2.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+    "atribuicao": null,
+    "uso_comercial": true,
+    "ficha": "./licencas/makehuman-cabelo_short01.md"
+   },
+   "skinned": true,
+   "compatibilidade": {
+    "corpo": [
+     "makehuman"
+    ]
+   },
+   "categoria": "cabelo",
+   "tags": [
+    "novo"
+   ]
+  },
+  {
+   "id": "mh-degrade",
+   "nome": "Degradê",
+   "arquivo3d": "./modelos/corpo/makehuman/cabelo_degrade_{sexo}.glb",
+   "status": "publicado",
+   "desenho": "raspado",
+   "licenca": {
+    "tipo": "CC0-1.0",
+    "autor": "MakeHuman Community (makehuman_system_assets, hair/short02, volume reduzido nas laterais e na nuca)",
+    "url_origem": "https://files2.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+    "atribuicao": null,
+    "uso_comercial": true,
+    "ficha": "./licencas/makehuman-cabelo_degrade.md"
+   },
+   "skinned": true,
+   "compatibilidade": {
+    "corpo": [
+     "makehuman"
+    ]
+   },
+   "categoria": "cabelo",
+   "tags": [
+    "novo"
+   ]
+  },
+  {
+   "id": "mh-texturizado",
+   "nome": "Texturizado",
+   "arquivo3d": "./modelos/corpo/makehuman/cabelo_hair05_{sexo}.glb",
+   "status": "publicado",
+   "desenho": "texturizado",
+   "licenca": {
+    "tipo": "CC0-1.0",
+    "autor": "culturalibre (MakeHuman Community, \"Hair 05\")",
+    "url_origem": "https://www.makehumancommunity.org/node/2445",
+    "atribuicao": null,
+    "uso_comercial": true,
+    "ficha": "./licencas/makehuman-cabelo_hair05.md"
+   },
+   "skinned": true,
+   "compatibilidade": {
+    "corpo": [
+     "makehuman"
+    ]
+   },
+   "categoria": "cabelo",
+   "tags": [
+    "novo"
+   ],
+   "sobChapeu": "mh-bem-curto"
+  },
+  {
+   "id": "mh-crespo-curto",
+   "nome": "Crespo curto",
+   "arquivo3d": "./modelos/corpo/makehuman/cabelo_afro_curto_{sexo}.glb",
+   "status": "publicado",
+   "desenho": "crespo",
+   "licenca": {
+    "tipo": "CC0-1.0",
+    "autor": "MakeHuman Community (makehuman_system_assets, hair/afro01, volume reduzido)",
+    "url_origem": "https://files2.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+    "atribuicao": null,
+    "uso_comercial": true,
+    "ficha": "./licencas/makehuman-cabelo_afro_curto.md"
+   },
+   "skinned": true,
+   "compatibilidade": {
+    "corpo": [
+     "makehuman"
+    ]
+   },
+   "categoria": "cabelo",
+   "tags": [
+    "novo"
+   ],
+   "sobChapeu": "mh-bem-curto",
+   "volumoso": true
+  },
+  {
+   "id": "mh-pixie",
+   "nome": "Pixie",
+   "arquivo3d": "./modelos/corpo/makehuman/cabelo_short03_{sexo}.glb",
+   "status": "publicado",
+   "desenho": "pixie",
+   "licenca": {
+    "tipo": "CC0-1.0",
+    "autor": "MakeHuman Community (makehuman_system_assets, hair/short03)",
+    "url_origem": "https://files2.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+    "atribuicao": null,
+    "uso_comercial": true,
+    "ficha": "./licencas/makehuman-cabelo_short03.md"
+   },
+   "skinned": true,
+   "compatibilidade": {
+    "corpo": [
+     "makehuman"
+    ]
+   },
+   "categoria": "cabelo",
+   "tags": [
+    "novo"
+   ]
+  },
+  {
+   "id": "mh-bob",
+   "nome": "Bob",
+   "arquivo3d": "./modelos/corpo/makehuman/cabelo_bob01_{sexo}.glb",
+   "status": "publicado",
+   "desenho": "bob",
+   "licenca": {
+    "tipo": "CC0-1.0",
+    "autor": "MakeHuman Community (makehuman_system_assets, hair/bob01)",
+    "url_origem": "https://files2.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+    "atribuicao": null,
+    "uso_comercial": true,
+    "ficha": "./licencas/makehuman-cabelo_bob01.md"
+   },
+   "skinned": true,
+   "compatibilidade": {
+    "corpo": [
+     "makehuman"
+    ]
+   },
+   "categoria": "cabelo",
+   "tags": [
+    "novo"
+   ],
+   "longo": true
+  },
+  {
+   "id": "mh-bob-reto",
+   "nome": "Bob reto",
+   "arquivo3d": "./modelos/corpo/makehuman/cabelo_bob_reto_{sexo}.glb",
+   "status": "publicado",
+   "desenho": "chanel",
+   "licenca": {
+    "tipo": "CC0-1.0",
+    "autor": "MargaretToigo (MakeHuman Community, \"Blunt Bob\")",
+    "url_origem": "https://www.makehumancommunity.org/node/1669",
+    "atribuicao": null,
+    "uso_comercial": true,
+    "ficha": "./licencas/makehuman-cabelo_bob_reto.md"
+   },
+   "skinned": true,
+   "compatibilidade": {
+    "corpo": [
+     "makehuman"
+    ]
+   },
+   "categoria": "cabelo",
+   "tags": [
+    "novo"
+   ],
+   "longo": true
+  },
+  {
+   "id": "mh-bob-franja",
+   "nome": "Bob com franja",
+   "arquivo3d": "./modelos/corpo/makehuman/cabelo_bob_franja_{sexo}.glb",
+   "status": "publicado",
+   "desenho": "bob-franja",
+   "licenca": {
+    "tipo": "CC0-1.0",
+    "autor": "MargaretToigo (MakeHuman Community, \"Blunt Bob with Bangs\")",
+    "url_origem": "https://www.makehumancommunity.org/node/1681",
+    "atribuicao": null,
+    "uso_comercial": true,
+    "ficha": "./licencas/makehuman-cabelo_bob_franja.md"
+   },
+   "skinned": true,
+   "compatibilidade": {
+    "corpo": [
+     "makehuman"
+    ]
+   },
+   "categoria": "cabelo",
+   "tags": [
+    "novo"
+   ],
+   "longo": true
+  },
+  {
+   "id": "mh-ondulado",
+   "nome": "Ondulado",
+   "arquivo3d": "./modelos/corpo/makehuman/cabelo_cacheado_nuvem_{sexo}.glb",
+   "status": "publicado",
+   "desenho": "cacheado",
+   "licenca": {
+    "tipo": "CC0-1.0",
+    "autor": "Cortu Johnstone (MakeHuman Community, \"Strawberry Cloud Hair\")",
+    "url_origem": "https://www.makehumancommunity.org/node/2808",
+    "atribuicao": null,
+    "uso_comercial": true,
+    "ficha": "./licencas/makehuman-cabelo_cacheado_nuvem.md"
+   },
+   "skinned": true,
+   "compatibilidade": {
+    "corpo": [
+     "makehuman"
+    ]
+   },
+   "categoria": "cabelo",
+   "tags": [
+    "novo"
+   ],
+   "longo": true,
+   "volumoso": true
+  },
+  {
+   "id": "mh-tranca",
+   "nome": "Trança",
+   "arquivo3d": "./modelos/corpo/makehuman/cabelo_braid01_{sexo}.glb",
+   "status": "publicado",
+   "desenho": "tranca",
+   "licenca": {
+    "tipo": "CC0-1.0",
+    "autor": "MakeHuman Community (makehuman_system_assets, hair/braid01)",
+    "url_origem": "https://files2.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+    "atribuicao": null,
+    "uso_comercial": true,
+    "ficha": "./licencas/makehuman-cabelo_braid01.md"
+   },
+   "skinned": true,
+   "compatibilidade": {
+    "corpo": [
+     "makehuman"
+    ]
+   },
+   "categoria": "cabelo",
+   "tags": [
+    "novo"
+   ],
+   "longo": true
   }
  ],
  "itens": [
@@ -3929,16 +4206,7 @@
    "slot": "tenis",
    "grupo": "Clássicos",
    "modelo": {
-    "perfil": "baixo",
-    "sola": "copo",
-    "material": "couro",
-    "pecas": [
-     "biqueira",
-     "recorteCalcanhar",
-     "ilhos"
-    ],
-    "perfuracao": true,
-    "cadarco": "fino"
+    "familia": "court"
    },
    "colorways": [
     {
@@ -4029,12 +4297,13 @@
    "conquista": null,
    "tags": [],
    "licenca": {
-    "tipo": "Modelo próprio (procedural)",
-    "autor": "Equipe PREMIER — geometria gerada em código",
+    "tipo": "proprio-procedural",
+    "autor": "Estúdio 3D PREMIER (geometria e texturas geradas em código, tenis/forma.js)",
     "url_origem": null,
     "atribuicao": null,
     "uso_comercial": true
-   }
+   },
+   "finalizado": true
   },
   {
    "id": "cano-alto-basquete-retro",
@@ -4045,18 +4314,7 @@
    "slot": "tenis",
    "grupo": "Clássicos",
    "modelo": {
-    "perfil": "basquete-alto",
-    "sola": "copo-fina",
-    "material": "couro",
-    "pecas": [
-     "biqueira",
-     "lateral",
-     "contraforte",
-     "ilhos",
-     "faixaTornozelo"
-    ],
-    "colarinhoAlto": true,
-    "cadarco": "fino"
+    "familia": "basquete-alto"
    },
    "colorways": [
     {
@@ -4146,12 +4404,13 @@
    "conquista": null,
    "tags": [],
    "licenca": {
-    "tipo": "Modelo próprio (procedural)",
-    "autor": "Equipe PREMIER — geometria gerada em código",
+    "tipo": "proprio-procedural",
+    "autor": "Estúdio 3D PREMIER (geometria e texturas geradas em código, tenis/forma.js)",
     "url_origem": null,
     "atribuicao": null,
     "uso_comercial": true
-   }
+   },
+   "finalizado": true
   },
   {
    "id": "skate-low-paineis",
@@ -4162,18 +4421,7 @@
    "slot": "tenis",
    "grupo": "Skate",
    "modelo": {
-    "perfil": "skate",
-    "sola": "vulc",
-    "material": "camurca",
-    "materialSobre": "camurca",
-    "pecas": [
-     "biqueira",
-     "lateral",
-     "contraforte",
-     "ilhos"
-    ],
-    "cadarco": "largo",
-    "lingua": 1.5
+    "familia": "skate"
    },
    "colorways": [
     {
@@ -4268,12 +4516,13 @@
    "conquista": null,
    "tags": [],
    "licenca": {
-    "tipo": "Modelo próprio (procedural)",
-    "autor": "Equipe PREMIER — geometria gerada em código",
+    "tipo": "proprio-procedural",
+    "autor": "Estúdio 3D PREMIER (geometria e texturas geradas em código, tenis/forma.js)",
     "url_origem": null,
     "atribuicao": null,
     "uso_comercial": true
-   }
+   },
+   "finalizado": true
   },
   {
    "id": "terrace-low-camurca",
@@ -4284,17 +4533,7 @@
    "slot": "tenis",
    "grupo": "Retrô",
    "modelo": {
-    "perfil": "terrace",
-    "sola": "gum",
-    "material": "camurca",
-    "materialSobre": "couro",
-    "pecas": [
-     "biqueiraT",
-     "contraforte",
-     "ilhos"
-    ],
-    "cadarco": "fino",
-    "lingua": 1.1
+    "familia": "terrace"
    },
    "colorways": [
     {
@@ -4384,12 +4623,13 @@
    "conquista": null,
    "tags": [],
    "licenca": {
-    "tipo": "Modelo próprio (procedural)",
-    "autor": "Equipe PREMIER — geometria gerada em código",
+    "tipo": "proprio-procedural",
+    "autor": "Estúdio 3D PREMIER (geometria e texturas geradas em código, tenis/forma.js)",
     "url_origem": null,
     "atribuicao": null,
     "uso_comercial": true
-   }
+   },
+   "finalizado": true
   },
   {
    "id": "court-retro-minimal",
@@ -4400,13 +4640,7 @@
    "slot": "tenis",
    "grupo": "Clássicos",
    "modelo": {
-    "perfil": "minimal",
-    "sola": "copo-fina",
-    "material": "couro",
-    "pecas": [
-     "contraforte"
-    ],
-    "cadarco": "fino"
+    "familia": "minimal"
    },
    "colorways": [
     {
@@ -4483,12 +4717,13 @@
    "conquista": null,
    "tags": [],
    "licenca": {
-    "tipo": "Modelo próprio (procedural)",
-    "autor": "Equipe PREMIER — geometria gerada em código",
+    "tipo": "proprio-procedural",
+    "autor": "Estúdio 3D PREMIER (geometria e texturas geradas em código, tenis/forma.js)",
     "url_origem": null,
     "atribuicao": null,
     "uso_comercial": true
-   }
+   },
+   "finalizado": true
   },
   {
    "id": "runner-retro-80",
@@ -4499,17 +4734,7 @@
    "slot": "tenis",
    "grupo": "Corrida",
    "modelo": {
-    "perfil": "runner80",
-    "sola": "cunha",
-    "material": "tela",
-    "materialSobre": "camurca",
-    "pecas": [
-     "biqueira",
-     "palaCamurca",
-     "contraforte",
-     "ilhos"
-    ],
-    "cadarco": "fino"
+    "familia": "runner-retro"
    },
    "colorways": [
     {
@@ -4586,12 +4811,13 @@
    "conquista": null,
    "tags": [],
    "licenca": {
-    "tipo": "Modelo próprio (procedural)",
-    "autor": "Equipe PREMIER — geometria gerada em código",
+    "tipo": "proprio-procedural",
+    "autor": "Estúdio 3D PREMIER (geometria e texturas geradas em código, tenis/forma.js)",
     "url_origem": null,
     "atribuicao": null,
     "uso_comercial": true
-   }
+   },
+   "finalizado": true
   },
   {
    "id": "dad-shoe-chunky",
@@ -4602,20 +4828,7 @@
    "slot": "tenis",
    "grupo": "Chunky",
    "modelo": {
-    "perfil": "dad",
-    "sola": "camadas",
-    "material": "malha",
-    "materialSobre": "couro",
-    "pecas": [
-     "biqueira",
-     "lateral",
-     "contraforte",
-     "pala",
-     "ilhos"
-    ],
-    "gordo": 1.04,
-    "cadarco": "fino",
-    "lingua": 1.2
+    "familia": "dad"
    },
    "colorways": [
     {
@@ -4696,32 +4909,24 @@
    "conquista": null,
    "tags": [],
    "licenca": {
-    "tipo": "Modelo próprio (procedural)",
-    "autor": "Equipe PREMIER — geometria gerada em código",
+    "tipo": "proprio-procedural",
+    "autor": "Estúdio 3D PREMIER (geometria e texturas geradas em código, tenis/forma.js)",
     "url_origem": null,
     "atribuicao": null,
     "uso_comercial": true
-   }
+   },
+   "finalizado": true
   },
   {
    "id": "runner-tech-bolha",
-   "nome": "Runner Tech Bolha",
+   "nome": "Runner Tech",
    "marca": null,
    "categoria": "tenis",
    "subcategoria": "tenis",
    "slot": "tenis",
    "grupo": "Corrida",
    "modelo": {
-    "perfil": "runner",
-    "sola": "bolha",
-    "material": "malha",
-    "materialSobre": "couro",
-    "pecas": [
-     "biqueira",
-     "contraforte",
-     "pala"
-    ],
-    "cadarco": "redondo"
+    "familia": "runner-tech"
    },
    "colorways": [
     {
@@ -4802,31 +5007,24 @@
    "conquista": null,
    "tags": [],
    "licenca": {
-    "tipo": "Modelo próprio (procedural)",
-    "autor": "Equipe PREMIER — geometria gerada em código",
+    "tipo": "proprio-procedural",
+    "autor": "Estúdio 3D PREMIER (geometria e texturas geradas em código, tenis/forma.js)",
     "url_origem": null,
     "atribuicao": null,
     "uso_comercial": true
-   }
+   },
+   "finalizado": true
   },
   {
    "id": "runner-sola-nuvem",
-   "nome": "Runner Sola Nuvem",
+   "nome": "Runner Conforto",
    "marca": null,
    "categoria": "tenis",
    "subcategoria": "tenis",
    "slot": "tenis",
    "grupo": "Corrida",
    "modelo": {
-    "perfil": "runner",
-    "sola": "nuvem",
-    "material": "malha",
-    "materialSobre": "couro",
-    "pecas": [
-     "contraforte",
-     "ilhos"
-    ],
-    "cadarco": "redondo"
+    "familia": "runner-almofada"
    },
    "colorways": [
     {
@@ -4903,12 +5101,13 @@
    "conquista": null,
    "tags": [],
    "licenca": {
-    "tipo": "Modelo próprio (procedural)",
-    "autor": "Equipe PREMIER — geometria gerada em código",
+    "tipo": "proprio-procedural",
+    "autor": "Estúdio 3D PREMIER (geometria e texturas geradas em código, tenis/forma.js)",
     "url_origem": null,
     "atribuicao": null,
     "uso_comercial": true
-   }
+   },
+   "finalizado": true
   },
   {
    "id": "runner-maximal-placa",
@@ -4919,15 +5118,7 @@
    "slot": "tenis",
    "grupo": "Corrida",
    "modelo": {
-    "perfil": "runner",
-    "sola": "maximal",
-    "material": "malha",
-    "materialSobre": "couro",
-    "pecas": [
-     "contraforte",
-     "biqueira"
-    ],
-    "cadarco": "redondo"
+    "familia": "maximal"
    },
    "colorways": [
     {
@@ -5008,12 +5199,13 @@
    "conquista": null,
    "tags": [],
    "licenca": {
-    "tipo": "Modelo próprio (procedural)",
-    "autor": "Equipe PREMIER — geometria gerada em código",
+    "tipo": "proprio-procedural",
+    "autor": "Estúdio 3D PREMIER (geometria e texturas geradas em código, tenis/forma.js)",
     "url_origem": null,
     "atribuicao": null,
     "uso_comercial": true
-   }
+   },
+   "finalizado": true
   },
   {
    "id": "cano-alto-lona",
@@ -5024,14 +5216,7 @@
    "slot": "tenis",
    "grupo": "Lona",
    "modelo": {
-    "perfil": "lona-alto",
-    "sola": "vulc",
-    "material": "tela",
-    "pecas": [
-     "borracha"
-    ],
-    "ilhosesLaterais": true,
-    "cadarco": "fino"
+    "familia": "lona-alto"
    },
    "colorways": [
     {
@@ -5126,12 +5311,13 @@
    "conquista": null,
    "tags": [],
    "licenca": {
-    "tipo": "Modelo próprio (procedural)",
-    "autor": "Equipe PREMIER — geometria gerada em código",
+    "tipo": "proprio-procedural",
+    "autor": "Estúdio 3D PREMIER (geometria e texturas geradas em código, tenis/forma.js)",
     "url_origem": null,
     "atribuicao": null,
     "uso_comercial": true
-   }
+   },
+   "finalizado": true
   },
   {
    "id": "slip-on-lona",
@@ -5142,14 +5328,7 @@
    "slot": "tenis",
    "grupo": "Lona",
    "modelo": {
-    "perfil": "slipon",
-    "sola": "vulc",
-    "material": "tela",
-    "pecas": [
-     "elastico",
-     "contraforte"
-    ],
-    "cadarco": "nenhum"
+    "familia": "slipon"
    },
    "colorways": [
     {
@@ -5230,12 +5409,13 @@
    "conquista": null,
    "tags": [],
    "licenca": {
-    "tipo": "Modelo próprio (procedural)",
-    "autor": "Equipe PREMIER — geometria gerada em código",
+    "tipo": "proprio-procedural",
+    "autor": "Estúdio 3D PREMIER (geometria e texturas geradas em código, tenis/forma.js)",
     "url_origem": null,
     "atribuicao": null,
     "uso_comercial": true
-   }
+   },
+   "finalizado": true
   },
   {
    "id": "taw",
@@ -5246,17 +5426,7 @@
    "slot": "tenis",
    "grupo": "Das lojas",
    "modelo": {
-    "perfil": "runner80",
-    "sola": "cunha",
-    "material": "tela",
-    "materialSobre": "camurca",
-    "pecas": [
-     "biqueira",
-     "palaCamurca",
-     "contraforte",
-     "ilhos"
-    ],
-    "cadarco": "fino"
+    "familia": "runner-retro"
    },
    "colorways": [
     {
@@ -5307,12 +5477,13 @@
    "conquista": null,
    "tags": [],
    "licenca": {
-    "tipo": "Modelo próprio (procedural)",
-    "autor": "Equipe PREMIER — geometria gerada em código",
+    "tipo": "proprio-procedural",
+    "autor": "Estúdio 3D PREMIER (geometria e texturas geradas em código, tenis/forma.js)",
     "url_origem": null,
     "atribuicao": null,
     "uso_comercial": true
-   }
+   },
+   "finalizado": true
   },
   {
    "id": "taf",
@@ -5323,16 +5494,7 @@
    "slot": "tenis",
    "grupo": "Das lojas",
    "modelo": {
-    "perfil": "baixo",
-    "sola": "copo",
-    "material": "couro",
-    "pecas": [
-     "biqueira",
-     "recorteCalcanhar",
-     "ilhos"
-    ],
-    "perfuracao": true,
-    "cadarco": "fino"
+    "familia": "court"
    },
    "colorways": [
     {
@@ -5383,12 +5545,13 @@
    "conquista": null,
    "tags": [],
    "licenca": {
-    "tipo": "Modelo próprio (procedural)",
-    "autor": "Equipe PREMIER — geometria gerada em código",
+    "tipo": "proprio-procedural",
+    "autor": "Estúdio 3D PREMIER (geometria e texturas geradas em código, tenis/forma.js)",
     "url_origem": null,
     "atribuicao": null,
     "uso_comercial": true
-   }
+   },
+   "finalizado": true
   },
   {
    "id": "dourado",
@@ -5399,16 +5562,8 @@
    "slot": "tenis",
    "grupo": "Conquistas",
    "modelo": {
-    "perfil": "baixo",
-    "sola": "copo",
-    "material": "metal",
-    "pecas": [
-     "biqueira",
-     "recorteCalcanhar",
-     "ilhos"
-    ],
-    "perfuracao": false,
-    "cadarco": "fino"
+    "familia": "court",
+    "material": "metal"
    },
    "colorways": [
     {
@@ -5446,12 +5601,13 @@
    "conquista": "meta",
    "tags": [],
    "licenca": {
-    "tipo": "Modelo próprio (procedural)",
-    "autor": "Equipe PREMIER — geometria gerada em código",
+    "tipo": "proprio-procedural",
+    "autor": "Estúdio 3D PREMIER (geometria e texturas geradas em código, tenis/forma.js)",
     "url_origem": null,
     "atribuicao": null,
     "uso_comercial": true
-   }
+   },
+   "finalizado": true
   },
   {
    "id": "diamante",
@@ -5462,18 +5618,8 @@
    "slot": "tenis",
    "grupo": "Conquistas",
    "modelo": {
-    "perfil": "basquete-alto",
-    "sola": "copo-fina",
-    "material": "cristal",
-    "pecas": [
-     "biqueira",
-     "lateral",
-     "contraforte",
-     "ilhos",
-     "faixaTornozelo"
-    ],
-    "colarinhoAlto": true,
-    "cadarco": "fino"
+    "familia": "minimal",
+    "material": "cristal"
    },
    "colorways": [
     {
@@ -5511,12 +5657,13 @@
    "conquista": "badge",
    "tags": [],
    "licenca": {
-    "tipo": "Modelo próprio (procedural)",
-    "autor": "Equipe PREMIER — geometria gerada em código",
+    "tipo": "proprio-procedural",
+    "autor": "Estúdio 3D PREMIER (geometria e texturas geradas em código, tenis/forma.js)",
     "url_origem": null,
     "atribuicao": null,
     "uso_comercial": true
-   }
+   },
+   "finalizado": true
   },
   {
    "id": "tmvp",
@@ -5527,19 +5674,7 @@
    "slot": "tenis",
    "grupo": "Conquistas",
    "modelo": {
-    "perfil": "basquete-alto",
-    "sola": "copo-fina",
-    "material": "couro",
-    "pecas": [
-     "biqueira",
-     "lateral",
-     "contraforte",
-     "ilhos",
-     "faixaTornozelo"
-    ],
-    "colarinhoAlto": true,
-    "cadarco": "fino",
-    "metalDetalhe": true
+    "familia": "basquete-alto"
    },
    "colorways": [
     {
@@ -5577,12 +5712,13 @@
    "conquista": "mvp",
    "tags": [],
    "licenca": {
-    "tipo": "Modelo próprio (procedural)",
-    "autor": "Equipe PREMIER — geometria gerada em código",
+    "tipo": "proprio-procedural",
+    "autor": "Estúdio 3D PREMIER (geometria e texturas geradas em código, tenis/forma.js)",
     "url_origem": null,
     "atribuicao": null,
     "uso_comercial": true
-   }
+   },
+   "finalizado": true
   },
   {
    "id": "tnatal",
@@ -5593,16 +5729,7 @@
    "slot": "tenis",
    "grupo": "Conquistas",
    "modelo": {
-    "perfil": "baixo",
-    "sola": "copo",
-    "material": "couro",
-    "pecas": [
-     "biqueira",
-     "recorteCalcanhar",
-     "ilhos"
-    ],
-    "perfuracao": true,
-    "cadarco": "fino"
+    "familia": "skate"
    },
    "colorways": [
     {
@@ -5640,12 +5767,13 @@
    "conquista": "natal",
    "tags": [],
    "licenca": {
-    "tipo": "Modelo próprio (procedural)",
-    "autor": "Equipe PREMIER — geometria gerada em código",
+    "tipo": "proprio-procedural",
+    "autor": "Estúdio 3D PREMIER (geometria e texturas geradas em código, tenis/forma.js)",
     "url_origem": null,
     "atribuicao": null,
     "uso_comercial": true
-   }
+   },
+   "finalizado": true
   },
   {
    "id": "camiseta-basica",
@@ -6777,6 +6905,688 @@
     "atribuicao": null,
     "uso_comercial": true,
     "ficha": "./licencas/makehuman-roupa-saia.md"
+   }
+  },
+  {
+   "id": "uniforme-xambre",
+   "nome": "Uniforme Xambre",
+   "marca": "Xambre",
+   "categoria": "roupas",
+   "subcategoria": "superior",
+   "slot": "top",
+   "grupo": "Das lojas",
+   "modelo": {
+    "corpo": "regular",
+    "manga": "curta",
+    "gola": "redonda"
+   },
+   "colorways": [
+    {
+     "id": "preto",
+     "nome": "Preto",
+     "cores": {
+      "base": "#1b1b1d",
+      "detalhe": "#1b1b1d",
+      "tinta": "#1b1b1d"
+     }
+    },
+    {
+     "id": "branco",
+     "nome": "Branco",
+     "cores": {
+      "base": "#f0f0ee",
+      "detalhe": "#f0f0ee",
+      "tinta": "#f0f0ee"
+     }
+    },
+    {
+     "id": "grafite",
+     "nome": "Grafite",
+     "cores": {
+      "base": "#3b3d42",
+      "detalhe": "#3b3d42",
+      "tinta": "#3b3d42"
+     }
+    },
+    {
+     "id": "marinho",
+     "nome": "Azul-marinho",
+     "cores": {
+      "base": "#1f2a44",
+      "detalhe": "#1f2a44",
+      "tinta": "#1f2a44"
+     }
+    }
+   ],
+   "miniatura": null,
+   "arquivo3d": null,
+   "roupaMH": "camiseta_ampla",
+   "skinned": true,
+   "escala": 1,
+   "encaixe": {
+    "grupo": "corpo",
+    "osso": "esqueleto"
+   },
+   "compatibilidade": {
+    "sexo": [
+     "m",
+     "f"
+    ],
+    "corpo": [
+     "makehuman"
+    ]
+   },
+   "status": "publicado",
+   "conquista": null,
+   "tags": [
+    "novo"
+   ],
+   "licenca": {
+    "tipo": "CC0-1.0",
+    "autor": "MakeHuman Community (makehuman_system_assets), ajustada com MPFB 2 — camiseta lisa, sem logotipo",
+    "url_origem": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+    "atribuicao": null,
+    "uso_comercial": true,
+    "ficha": "./licencas/makehuman-roupa-camiseta_ampla.md"
+   }
+  },
+  {
+   "id": "camisa-jeans",
+   "nome": "Camisa Jeans",
+   "marca": null,
+   "categoria": "roupas",
+   "subcategoria": "superior",
+   "slot": "top",
+   "grupo": "Camisas & Jaquetas",
+   "modelo": {
+    "corpo": "regular",
+    "manga": "longa",
+    "gola": "polo"
+   },
+   "colorways": [
+    {
+     "id": "original",
+     "nome": "Jeans",
+     "cores": {
+      "base": "#4d6c93",
+      "detalhe": "#2a2a2a",
+      "tinta": "#ffffff"
+     }
+    },
+    {
+     "id": "escuro",
+     "nome": "Escuro",
+     "cores": {
+      "base": "#2a2c34",
+      "detalhe": "#2a2a2a",
+      "tinta": "#7d7f86"
+     }
+    },
+    {
+     "id": "preto",
+     "nome": "Preto",
+     "cores": {
+      "base": "#1d1d20",
+      "detalhe": "#2a2a2a",
+      "tinta": "#4a4b50"
+     }
+    }
+   ],
+   "miniatura": null,
+   "arquivo3d": null,
+   "roupaMH": "camisa_jeans",
+   "skinned": true,
+   "escala": 1,
+   "encaixe": {
+    "grupo": "corpo",
+    "osso": "esqueleto"
+   },
+   "compatibilidade": {
+    "sexo": [
+     "m",
+     "f"
+    ],
+    "corpo": [
+     "makehuman"
+    ]
+   },
+   "status": "publicado",
+   "conquista": null,
+   "tags": [
+    "novo"
+   ],
+   "licenca": {
+    "tipo": "CC0-1.0",
+    "autor": "MakeHuman Community (makehuman_system_assets, clothes/male_casualsuit01, parte de cima)",
+    "url_origem": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+    "atribuicao": null,
+    "uso_comercial": true,
+    "ficha": "./licencas/makehuman-roupa-camisa_jeans.md"
+   }
+  },
+  {
+   "id": "jardineira",
+   "nome": "Jardineira",
+   "marca": null,
+   "categoria": "roupas",
+   "subcategoria": "superior",
+   "slot": "top",
+   "grupo": "Conjuntos & Vestidos",
+   "modelo": {
+    "corpo": "regular",
+    "manga": "curta",
+    "gola": "redonda",
+    "tipo": "jardineira"
+   },
+   "colorways": [
+    {
+     "id": "original",
+     "nome": "Jeans",
+     "cores": {
+      "base": "#5d83b8",
+      "detalhe": "#2a2a2a",
+      "tinta": "#ffffff"
+     }
+    },
+    {
+     "id": "escuro",
+     "nome": "Escuro",
+     "cores": {
+      "base": "#2a2c34",
+      "detalhe": "#2a2a2a",
+      "tinta": "#7d7f86"
+     }
+    },
+    {
+     "id": "preto",
+     "nome": "Preto",
+     "cores": {
+      "base": "#1d1d20",
+      "detalhe": "#2a2a2a",
+      "tinta": "#4a4b50"
+     }
+    }
+   ],
+   "miniatura": null,
+   "arquivo3d": null,
+   "roupaMH": "jardineira",
+   "skinned": true,
+   "escala": 1,
+   "encaixe": {
+    "grupo": "corpo",
+    "osso": "esqueleto"
+   },
+   "compatibilidade": {
+    "sexo": [
+     "m",
+     "f"
+    ],
+    "corpo": [
+     "makehuman"
+    ]
+   },
+   "status": "publicado",
+   "conquista": null,
+   "tags": [
+    "novo"
+   ],
+   "licenca": {
+    "tipo": "CC0-1.0",
+    "autor": "MakeHuman Community (makehuman_system_assets, clothes/male_worksuit01)",
+    "url_origem": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+    "atribuicao": null,
+    "uso_comercial": true,
+    "ficha": "./licencas/makehuman-roupa-jardineira.md"
+   },
+   "cobreBottom": true
+  },
+  {
+   "id": "saia-babados",
+   "nome": "Saia de Babados",
+   "marca": null,
+   "categoria": "roupas",
+   "subcategoria": "inferior",
+   "slot": "bottom",
+   "grupo": "Shorts & Saias",
+   "modelo": {
+    "corte": "saia"
+   },
+   "colorways": [
+    {
+     "id": "branco",
+     "nome": "Branco",
+     "cores": {
+      "base": "#f0f0ee",
+      "detalhe": "#f0f0ee",
+      "tinta": "#f0f0ee"
+     }
+    },
+    {
+     "id": "preto",
+     "nome": "Preto",
+     "cores": {
+      "base": "#232326",
+      "detalhe": "#232326",
+      "tinta": "#232326"
+     }
+    },
+    {
+     "id": "grafite",
+     "nome": "Grafite",
+     "cores": {
+      "base": "#45474c",
+      "detalhe": "#45474c",
+      "tinta": "#45474c"
+     }
+    },
+    {
+     "id": "marinho",
+     "nome": "Azul-marinho",
+     "cores": {
+      "base": "#26324f",
+      "detalhe": "#26324f",
+      "tinta": "#26324f"
+     }
+    },
+    {
+     "id": "verde",
+     "nome": "Verde",
+     "cores": {
+      "base": "#3e6b4b",
+      "detalhe": "#3e6b4b",
+      "tinta": "#3e6b4b"
+     }
+    },
+    {
+     "id": "vinho",
+     "nome": "Vinho",
+     "cores": {
+      "base": "#6e1426",
+      "detalhe": "#6e1426",
+      "tinta": "#6e1426"
+     }
+    },
+    {
+     "id": "premier",
+     "nome": "Laranja PREMIER",
+     "cores": {
+      "base": "#f88e12",
+      "detalhe": "#f88e12",
+      "tinta": "#f88e12"
+     }
+    },
+    {
+     "id": "areia",
+     "nome": "Areia",
+     "cores": {
+      "base": "#c9b48a",
+      "detalhe": "#c9b48a",
+      "tinta": "#c9b48a"
+     }
+    }
+   ],
+   "miniatura": null,
+   "arquivo3d": null,
+   "roupaMH": "saia_babado",
+   "skinned": true,
+   "escala": 1,
+   "encaixe": {
+    "grupo": "corpo",
+    "osso": "esqueleto"
+   },
+   "compatibilidade": {
+    "sexo": [
+     "f"
+    ],
+    "corpo": [
+     "makehuman"
+    ]
+   },
+   "status": "publicado",
+   "conquista": null,
+   "tags": [
+    "novo"
+   ],
+   "licenca": {
+    "tipo": "CC0-1.0",
+    "autor": "MargaretToigo/MRT (MakeHuman Community, \"Tiered Skirt Mini\")",
+    "url_origem": "https://www.makehumancommunity.org/node/1668",
+    "atribuicao": null,
+    "uso_comercial": true,
+    "ficha": "./licencas/makehuman-roupa-saia_babado.md"
+   }
+  },
+  {
+   "id": "saia-longa",
+   "nome": "Saia Longa",
+   "marca": null,
+   "categoria": "roupas",
+   "subcategoria": "inferior",
+   "slot": "bottom",
+   "grupo": "Shorts & Saias",
+   "modelo": {
+    "corte": "saia"
+   },
+   "colorways": [
+    {
+     "id": "branco",
+     "nome": "Branco",
+     "cores": {
+      "base": "#f0f0ee",
+      "detalhe": "#f0f0ee",
+      "tinta": "#f0f0ee"
+     }
+    },
+    {
+     "id": "preto",
+     "nome": "Preto",
+     "cores": {
+      "base": "#232326",
+      "detalhe": "#232326",
+      "tinta": "#232326"
+     }
+    },
+    {
+     "id": "grafite",
+     "nome": "Grafite",
+     "cores": {
+      "base": "#45474c",
+      "detalhe": "#45474c",
+      "tinta": "#45474c"
+     }
+    },
+    {
+     "id": "marinho",
+     "nome": "Azul-marinho",
+     "cores": {
+      "base": "#26324f",
+      "detalhe": "#26324f",
+      "tinta": "#26324f"
+     }
+    },
+    {
+     "id": "verde",
+     "nome": "Verde",
+     "cores": {
+      "base": "#3e6b4b",
+      "detalhe": "#3e6b4b",
+      "tinta": "#3e6b4b"
+     }
+    },
+    {
+     "id": "vinho",
+     "nome": "Vinho",
+     "cores": {
+      "base": "#6e1426",
+      "detalhe": "#6e1426",
+      "tinta": "#6e1426"
+     }
+    },
+    {
+     "id": "premier",
+     "nome": "Laranja PREMIER",
+     "cores": {
+      "base": "#f88e12",
+      "detalhe": "#f88e12",
+      "tinta": "#f88e12"
+     }
+    },
+    {
+     "id": "areia",
+     "nome": "Areia",
+     "cores": {
+      "base": "#c9b48a",
+      "detalhe": "#c9b48a",
+      "tinta": "#c9b48a"
+     }
+    }
+   ],
+   "miniatura": null,
+   "arquivo3d": null,
+   "roupaMH": "saia_longa",
+   "skinned": true,
+   "escala": 1,
+   "encaixe": {
+    "grupo": "corpo",
+    "osso": "esqueleto"
+   },
+   "compatibilidade": {
+    "sexo": [
+     "f"
+    ],
+    "corpo": [
+     "makehuman"
+    ]
+   },
+   "status": "publicado",
+   "conquista": null,
+   "tags": [
+    "novo"
+   ],
+   "licenca": {
+    "tipo": "CC0-1.0",
+    "autor": "MargaretToigo/MRT (MakeHuman Community, \"Long Full Skirt\")",
+    "url_origem": "https://www.makehumancommunity.org/node/1727",
+    "atribuicao": null,
+    "uso_comercial": true,
+    "ficha": "./licencas/makehuman-roupa-saia_longa.md"
+   }
+  },
+  {
+   "id": "calca-jogger-moletom",
+   "nome": "Calça Jogger",
+   "marca": null,
+   "categoria": "roupas",
+   "subcategoria": "inferior",
+   "slot": "bottom",
+   "grupo": "Calças",
+   "modelo": {
+    "corte": "jogger"
+   },
+   "colorways": [
+    {
+     "id": "branco",
+     "nome": "Branco",
+     "cores": {
+      "base": "#f0f0ee",
+      "detalhe": "#f0f0ee",
+      "tinta": "#f0f0ee"
+     }
+    },
+    {
+     "id": "preto",
+     "nome": "Preto",
+     "cores": {
+      "base": "#232326",
+      "detalhe": "#232326",
+      "tinta": "#232326"
+     }
+    },
+    {
+     "id": "grafite",
+     "nome": "Grafite",
+     "cores": {
+      "base": "#45474c",
+      "detalhe": "#45474c",
+      "tinta": "#45474c"
+     }
+    },
+    {
+     "id": "marinho",
+     "nome": "Azul-marinho",
+     "cores": {
+      "base": "#26324f",
+      "detalhe": "#26324f",
+      "tinta": "#26324f"
+     }
+    },
+    {
+     "id": "verde",
+     "nome": "Verde",
+     "cores": {
+      "base": "#3e6b4b",
+      "detalhe": "#3e6b4b",
+      "tinta": "#3e6b4b"
+     }
+    },
+    {
+     "id": "vinho",
+     "nome": "Vinho",
+     "cores": {
+      "base": "#6e1426",
+      "detalhe": "#6e1426",
+      "tinta": "#6e1426"
+     }
+    },
+    {
+     "id": "premier",
+     "nome": "Laranja PREMIER",
+     "cores": {
+      "base": "#f88e12",
+      "detalhe": "#f88e12",
+      "tinta": "#f88e12"
+     }
+    },
+    {
+     "id": "areia",
+     "nome": "Areia",
+     "cores": {
+      "base": "#c9b48a",
+      "detalhe": "#c9b48a",
+      "tinta": "#c9b48a"
+     }
+    }
+   ],
+   "miniatura": null,
+   "arquivo3d": null,
+   "roupaMH": "calca_jogger",
+   "skinned": true,
+   "escala": 1,
+   "encaixe": {
+    "grupo": "corpo",
+    "osso": "esqueleto"
+   },
+   "compatibilidade": {
+    "sexo": [
+     "m",
+     "f"
+    ],
+    "corpo": [
+     "makehuman"
+    ]
+   },
+   "status": "publicado",
+   "conquista": null,
+   "tags": [
+    "novo"
+   ],
+   "licenca": {
+    "tipo": "CC0-1.0",
+    "autor": "eris (MakeHuman Community, \"Jogging_Pants_2\")",
+    "url_origem": "https://www.makehumancommunity.org/node/3116",
+    "atribuicao": null,
+    "uso_comercial": true,
+    "ficha": "./licencas/makehuman-roupa-calca_jogger.md"
+   }
+  },
+  {
+   "id": "trail-ripstop",
+   "nome": "Trail Ripstop",
+   "marca": null,
+   "categoria": "tenis",
+   "subcategoria": "tenis",
+   "slot": "tenis",
+   "grupo": "Corrida & Trilha",
+   "modelo": {
+    "familia": "trilha"
+   },
+   "colorways": [
+    {
+     "id": "oliva-laranja",
+     "nome": "Oliva/Laranja",
+     "cores": {
+      "cabedal": "#5b6346",
+      "sobreposicao": "#3a3d2c",
+      "entressola": "#e9e4d8",
+      "solado": "#2b2b2b",
+      "cadarco": "#f88e12",
+      "detalhe": "#f88e12",
+      "forro": "#2b2b2b",
+      "acento": "#f88e12"
+     }
+    },
+    {
+     "id": "cinza-azul",
+     "nome": "Cinza/Azul",
+     "cores": {
+      "cabedal": "#8b9096",
+      "sobreposicao": "#3c4148",
+      "entressola": "#f2f2ef",
+      "solado": "#1f2328",
+      "cadarco": "#2f6db3",
+      "detalhe": "#2f6db3",
+      "forro": "#2a2d31",
+      "acento": "#2f6db3"
+     }
+    },
+    {
+     "id": "preto-total",
+     "nome": "Preto Total",
+     "cores": {
+      "cabedal": "#25262a",
+      "sobreposicao": "#17181b",
+      "entressola": "#2e3034",
+      "solado": "#141416",
+      "cadarco": "#2b2c30",
+      "detalhe": "#3a3c41",
+      "forro": "#17181b",
+      "acento": "#3a3c41"
+     }
+    },
+    {
+     "id": "areia-verde",
+     "nome": "Areia/Verde",
+     "cores": {
+      "cabedal": "#cdbf9e",
+      "sobreposicao": "#8a7b58",
+      "entressola": "#f1ede3",
+      "solado": "#3b3f2c",
+      "cadarco": "#2f5d45",
+      "detalhe": "#2f5d45",
+      "forro": "#8a7b58",
+      "acento": "#2f5d45"
+     }
+    }
+   ],
+   "miniatura": "./miniaturas/tenis/trail-ripstop/{cw}.png",
+   "arquivo3d": null,
+   "escala": 1,
+   "encaixe": {
+    "grupo": "pes",
+    "osso": "pe"
+   },
+   "compatibilidade": {
+    "sexo": [
+     "m",
+     "f"
+    ],
+    "corpo": [
+     "padrao",
+     "makehuman"
+    ]
+   },
+   "status": "publicado",
+   "conquista": null,
+   "tags": [
+    "novo"
+   ],
+   "finalizado": true,
+   "licenca": {
+    "tipo": "proprio-procedural",
+    "autor": "Estúdio 3D PREMIER (geometria e texturas geradas em código, tenis/forma.js)",
+    "url_origem": null,
+    "atribuicao": null,
+    "uso_comercial": true
    }
   }
  ],
